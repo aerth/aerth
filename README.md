@@ -4,8 +4,6 @@
 
 new gpg: (ed25519, requires gpg2) `9D7F02B4C4184B98698E2F1ED0A521A9B7AFA5D2`
 
-mail: `aerth` `@` `sdf` `org`
-
-mail: `aerth` `@` `riseup` `net`
+mail: `aerth.coffee` `@` `protonmail` `com`
 
 aqua/other: `0xA4206C2675b5b3c0845420651836A3612EF17e5b`
